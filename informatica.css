@@ -1,0 +1,154 @@
+/* ======== RESET GENERAL ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ======== ESTILOS GENERALES ======== */
+body {
+  background: linear-gradient(to bottom, #f0f0f0, #d6d6d6);
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ======== HEADER ======== */
+header {
+  background:  #003366; /* Azul corporativo */
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow:  0 2px 12px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* ======== MENÚ PRINCIPAL ======== */
+nav .menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav .menu li {
+  position: relative;
+}
+
+nav .menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 15px;
+  transition: background 0.3s ease;
+}
+
+nav .menu a:hover {
+  background:   #004080;
+  border-radius: 5px;
+}
+
+/* ======== SUBMENÚ ======== */
+nav .submenu {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background:  #004080;
+  list-style: none;
+  padding: 10px 0;
+  min-width: 200px;
+  border-radius: 5px;
+  box-shadow:  0 3px 8px rgba(0,0,0,0.3);
+}
+
+nav .submenu li {
+  text-align: left;
+}
+
+nav .submenu a {
+  display: block;
+  padding: 8px 20px;
+  color: white;
+}
+
+nav .submenu a:hover {
+  background: #003366;
+}
+
+nav .dropdown:hover .submenu {
+  display: block;
+}
+
+/* ======== SECCIÓN PRINCIPAL ======== */
+main {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow:  0 3px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+main h2 {
+  color: #003366;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+main h3 {
+  color:  #004080;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+/* ======== LISTA DE TEMAS ======== */
+main ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+  padding: 0;
+}
+
+main ul li {
+  background: #ecf0f1;
+  padding: 15px;
+  border-radius: 8px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  font-weight: 500;
+}
+main ul li {
+  background: #f8f9fa;
+  padding: 18px;
+  border-radius: 8px;
+  border-left: 5px solid #ffc107; /* Línea dorada empresarial */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-weight: 500;
+}
+
+main ul li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+main ul li:hover {
+  transform: translateY(-5px);
+  background: #dfe6e9;
+}
+
+/* ======== FOOTER OPCIONAL ======== */
+footer {
+  margin-top: 50px;
+  text-align: center;
+  padding: 20px;
+  background: #003366;
+  color: white;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,189 @@
+/* ======== RESET GENERAL ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* ======== ESTILOS GENERALES ======== */
+body {
+  background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+  color: #333;
+  line-height: 1.6;
+}
+/* ======== HEADER ======== */
+header {
+  background: #003366; /* Azul corporativo */
+  color: white;
+  padding: 25px 0;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+/* ======== MENÚ PRINCIPAL ======== */
+nav .menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+/* ======== SUBMENÚ ======== */
+nav .submenu {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: #004080;
+  list-style: none;
+  padding: 10px 0;
+  min-width: 220px;
+  border-radius: 6px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+nav .submenu li {
+  text-align: left;
+}
+
+nav .submenu a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  font-weight: normal;
+}
+
+nav .submenu a:hover {
+  background: #003366;
+}
+
+nav .dropdown:hover .submenu {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+/* ======== ANIMACIÓN DEL SUBMENÚ ======== */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-5px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+nav .menu li {
+  position: relative;
+}
+
+nav .menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 18px;
+  transition: all 0.3s ease;
+}
+
+nav .menu a:hover {
+  background: #004080;
+  border-radius: 5px;
+  transform: translateY(-2px);
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.eventos {
+  padding: 50px;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.eventos h2 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+  color: #4b0082;
+}
+
+.intro-eventos {
+  font-size: 1.1em;
+  color: #555;
+  margin-bottom: 40px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contenedor-eventos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.tarjeta-evento {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.tarjeta-evento:hover {
+  transform: translateY(-5px);
+}
+
+.tarjeta-evento img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.contenido-evento {
+  display: flex;
+  padding: 15px;
+  align-items: flex-start;
+}
+
+.fecha-evento {
+  background: #ff69b4;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 70px;
+  margin-right: 15px;
+}
+
+.fecha-evento .dia {
+  font-size: 1.6em;
+  font-weight: bold;
+  display: block;
+}
+
+.fecha-evento .mes {
+  font-size: 1em;
+  text-transform: uppercase;
+  display: block;
+}
+
+.fecha-evento .anio {
+  font-size: 0.8em;
+}
+
+.info-evento {
+  text-align: left;
+}
+
+.info-evento h3 {
+  margin: 0 0 8px;
+  color: #4b0082;
+  font-size: 1.2em;
+}
+
+.info-evento p {
+  margin: 4px 0;
+  color: #333;
+  font-size: 0.95em;
+}
+
+.lugar {
+  font-weight: bold;
+  color: #555;
+}

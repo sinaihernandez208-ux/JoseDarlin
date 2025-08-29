@@ -1,0 +1,188 @@
+/* ======== RESET GENERAL ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* ======== ESTILOS GENERALES ======== */
+body {
+  background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+  color: #333;
+  line-height: 1.6;
+}
+/* ======== HEADER ======== */
+header {
+  background: #003366; /* Azul corporativo */
+  color: white;
+  padding: 25px 0;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+/* ======== MENÚ PRINCIPAL ======== */
+nav .menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+/* ======== SUBMENÚ ======== */
+nav .submenu {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: #004080;
+  list-style: none;
+  padding: 10px 0;
+  min-width: 220px;
+  border-radius: 6px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+nav .submenu li {
+  text-align: left;
+}
+
+nav .submenu a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  font-weight: normal;
+}
+
+nav .submenu a:hover {
+  background: #003366;
+}
+
+nav .dropdown:hover .submenu {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+/* ======== ANIMACIÓN DEL SUBMENÚ ======== */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-5px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+nav .menu li {
+  position: relative;
+}
+
+nav .menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 18px;
+  transition: all 0.3s ease;
+}
+
+nav .menu a:hover {
+  background: #004080;
+  border-radius: 5px;
+  transform: translateY(-2px);
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+#footer {
+		background: #282b34 url("images/overlay.png");
+		color: #eee;
+		color: rgba(255, 255, 255, 0.5);
+		padding-bottom: 6em;
+	}
+
+		#footer h1, #footer h2, #footer h3, #footer h4, #footer h5, #footer h6, #footer strong, #footer b, #footer a {
+			color: #fff;
+		}
+
+		#footer hr {
+			border-top-color: #333;
+			border-top-color: rgba(255, 255, 255, 0.05);
+		}
+
+		#footer form input[type="text"],
+		#footer form input[type="email"],
+		#footer form input[type="password"],
+		#footer form select,
+		#footer form textarea {
+			background: #ccc;
+			box-shadow: none;
+		}
+
+			#footer form input[type="text"]:focus,
+			#footer form input[type="email"]:focus,
+			#footer form input[type="password"]:focus,
+			#footer form select:focus,
+			#footer form textarea:focus {
+				background: #fff;
+			}
+
+		#footer input[type="button"],
+		#footer input[type="submit"],
+		#footer input[type="reset"],
+		#footer button,
+		#footer .button {
+			color: #fff;
+			box-shadow: inset 0px 0px 2px 0px rgba(255, 255, 255, 0.5);
+		}
+
+			#footer input[type="button"]:hover,
+			#footer input[type="submit"]:hover,
+			#footer input[type="reset"]:hover,
+			#footer button:hover,
+			#footer .button:hover {
+				color: #fff;
+				box-shadow: inset 0px 0px 2px 0px rgba(255, 255, 255, 0.65);
+			}
+
+			#footer input[type="button"]:active,
+			#footer input[type="submit"]:active,
+			#footer input[type="reset"]:active,
+			#footer button:active,
+			#footer .button:active {
+				box-shadow: inset 0px 0px 2px 0px rgba(255, 255, 255, 0.75);
+			}
+
+			#footer input[type="button"].style2:active,
+			#footer input[type="submit"].style2:active,
+			#footer input[type="reset"].style2:active,
+			#footer button.style2:active,
+			#footer .button.style2:active {
+				box-shadow: inset 0px 0px 2px 0px rgba(255, 255, 255, 0.75);
+			}
+
+		#footer .title {
+			background: #282b34 url("images/overlay.png");
+			color: #eee;
+		}
+
+		#footer header.style1 {
+			padding-bottom: 6em;
+			margin-bottom: 6em;
+			border-bottom: solid 1px rgba(255, 255, 255, 0.05);
+		}
+
+			#footer header.style1 h2 {
+				color: #fff;
+			}
+
+			#footer header.style1 .p {
+				color: inherit;
+			}
+
+		#footer .feature-list {
+			max-width: 100%;
+		}
+
+			#footer .feature-list section {
+				border-top-color: rgba(255, 255, 255, 0.05);
+			}
+
+			#footer .feature-list h3:before {
+				background: #3d4249 url("images/overlay.png");
+			}
